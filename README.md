@@ -1,6 +1,6 @@
 # Cinematic Video Edit: a Claude Code skill
 
-Teach Claude Code to cut cinematic travel, safari, hotel, fashion and brand reels: pacing measured from real reference videos, scene-by-scene storytelling, shot rejection rules, natural colour, clean sound, and an export check that measures the result.
+**Turn raw footage into cinematic reels that make a lifestyle brand look premium.** This skill teaches Claude Code to edit with a story, not just a montage: pacing measured from real reference videos, strict shot selection, warm natural colour, clean sound, and a quality check on every export.
 
 ## Install
 

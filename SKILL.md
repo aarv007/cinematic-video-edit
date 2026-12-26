@@ -1,6 +1,6 @@
 ---
 name: cinematic-video-edit
-description: Cinematic editing for travel, safari, hotel, fashion and brand films and reels - real moments, natural sound, warm natural colour, no text by default. Use when the user asks for a cinematic edit, reel or film, a travel, hotel or lifestyle film, or an edit "like this reference", and when they say "save it as cinematic" (append the lesson here).
+description: Cinematic reels for lifestyle brands - story-driven cuts, premium natural colour, clean sound, no text by default. Use when the user asks for a cinematic edit, reel or film, a brand, fashion, hotel, travel or lifestyle film, or an edit "like this reference", and when they say "save it as cinematic" (append the lesson here).
 ---
 
 # Cinematic video edit
