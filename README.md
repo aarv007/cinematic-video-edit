@@ -49,4 +49,4 @@ No footage, music or LUTs are included. Bring your own and check you have the ri
 
 ## Licence
 
-MIT. Shot by Aarav.
+MIT. By ShotByAarv.
